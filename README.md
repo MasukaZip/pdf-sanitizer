@@ -16,15 +16,28 @@ Para resolver esse problema simples e ter uma experiência de estudo muito mais 
 
 ## 🚀 Como Usar
 
-1. Clone este repositório para o seu computador:
+### Pré-requisitos
+Antes de começar, certifique-se de ter instalado em sua máquina:
+- **[Python 3.8+](https://www.python.org/downloads/)** (Durante a instalação no Windows, não esqueça de marcar a opção *"Add Python to PATH"*).
+- **[Git](https://git-scm.com/downloads)** (Opcional, para clonar o repositório).
+
+### Passos da Instalação
+1. Baixe este projeto para o seu computador. Você pode fazer o download do ZIP clicando em "Code" lá em cima, ou usar o Git pelo terminal:
    ```bash
-   git clone https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git
+   git clone https://github.com/MasukaZip/pdf-sanitizer.git
    ```
-2. Acesse a pasta do projeto e instale as dependências:
+
+2. Entre na pasta do projeto recém-baixado:
+   ```bash
+   cd pdf-sanitizer
+   ```
+
+3. Instale as bibliotecas necessárias para o programa funcionar. No seu terminal, digite:
    ```bash
    pip install -r requirements.txt
    ```
-3. Execute a aplicação:
+
+4. Agora é só iniciar a ferramenta com o comando:
    ```bash
    python app.py
    ```
