@@ -1,0 +1,26 @@
+# Arquivos do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais (caso você crie um futuramente)
+venv/
+env/
+.venv/
+
+# Configurações de editores de texto ou IDEs (VSCode, PyCharm)
+.vscode/
+.idea/
+
+# Arquivos de PDF locais (ISSO É MUITO IMPORTANTE)
+# Isso impede que você envie para o GitHub os seus PDFs de teste sem querer
+*.pdf
+
+# Variáveis de ambiente sensíveis e arquivos de cache
+.env
+.cache/
+
+# Pastas de saída (se seu app gerar PDFs em pastas específicas, podemos ignorar aqui)
+output/
+saida/
+downloads/
